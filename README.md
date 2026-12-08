@@ -17,7 +17,7 @@ interested in agent orchestration and developer tooling
 
 <!-- + [flipper interview prep] -->
 
-[natashatran.dev](https://natashatran.dev) · [donate](https://ko-fi.com/pocari2k)
+[natashatran.dev](https://natashatran.dev) · [support](https://ko-fi.com/pocari2k)
 
 <!--
 if you've ever used my software and want to support me, donate [here](https://ko-fi.com/pocari2k) <3
