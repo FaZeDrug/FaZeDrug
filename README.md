@@ -9,7 +9,7 @@
 
 i'm natasha tran — cs @ uc san diego '26
 
-interested in agent orchestration and developer tooling
+interested in agent orchestration, web3, roblox dev, and developer tooling
 
 + [google calendar event length](https://chromewebstore.google.com/detail/google-calendar-event-len/noigmncmopplmmbnnddkdbkihnjlimne?authuser=0&hl=en) — 1k+ installs
 + [published ml research](https://scholar.google.com/citations?user=EbTNfYQAAAAJ) @ ieee — analyzed child safety in roblox
