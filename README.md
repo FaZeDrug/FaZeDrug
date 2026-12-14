@@ -11,6 +11,7 @@ i'm natasha tran — cs @ uc san diego '26
 
 interested in agent orchestration, web3, roblox dev, and developer tooling
 
++ [won coinbase's sponsor track @ calhacks '26](https://devpost.com/software/stockup-y21xrv)
 + [google calendar event length](https://chromewebstore.google.com/detail/google-calendar-event-len/noigmncmopplmmbnnddkdbkihnjlimne?authuser=0&hl=en) — 1k+ installs
 + [published ml research](https://scholar.google.com/citations?user=EbTNfYQAAAAJ) @ ieee — analyzed child safety in roblox
 + open source: [e2e](https://github.com/e2e-inc/e2e/pulls?q=is%3Apr+is%3Amerged+author%3AFaZeDrug)
